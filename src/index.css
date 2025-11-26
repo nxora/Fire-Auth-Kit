@@ -1,0 +1,139 @@
+/* Global Reset + Font */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b); /* Fiery orange-to-peach gradient */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* Auth Container - Glassmorphism + Shadow */
+.auth-container {
+  width: 90%;
+  max-width: 420px;
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.85); /* Semi-transparent white */
+  backdrop-filter: blur(10px); /* Glass effect (works in modern browsers) */
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  text-align: center;
+}
+
+.auth-container h2 {
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  color: #e63946; /* Vibrant red-orange */
+  font-size: 2rem;
+}
+
+/* Form Inputs */
+form input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 2px solid #ff7e5f;
+  border-radius: 12px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #ff5e3a;
+  box-shadow: 0 0 0 3px rgba(255, 94, 58, 0.2);
+}
+
+/* Primary Button (Log In / Sign Up / Reset) */
+form button,
+.google-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: all 0.3s ease;
+}
+
+form button {
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 126, 95, 0.4);
+}
+
+form button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 126, 95, 0.6);
+}
+
+form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Google Sign-In Button */
+.google-btn {
+  background: white;
+  color: #444;
+  border: 2px solid #e0e0e0;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.google-btn:hover:not(:disabled) {
+  background: #f9f9f9;
+  border-color: #ccc;
+}
+
+/* Links */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+  font-size: 0.95rem;
+}
+
+.links a {
+  color: #e63946;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.links a:hover {
+  color: #ff5e3a;
+  text-decoration: underline;
+}
+
+/* Alerts */
+.error,
+.success {
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.error {
+  background-color: rgba(230, 57, 70, 0.15);
+  color: #e63946;
+  border: 1px solid #e63946;
+}
+
+.success {
+  background-color: rgba(46, 125, 50, 0.15);
+  color: #2e7d32;
+  border: 1px solid #2e7d32;
+}
