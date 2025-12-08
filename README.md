@@ -187,4 +187,4 @@ Or more granular per-collection rules as your app grows.
 
 Happy coding! 🚀
 
-Made with 💖 [Nexora](https://github.com/nxora)
+Made with 💖 [[Nexora](https://github.com/davex-ai)
