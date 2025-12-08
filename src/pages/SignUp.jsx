@@ -64,7 +64,7 @@ export default function Signup() {
       <div className="links">
         Already have an account? <Link to="/login">Log In</Link>
       </div>
-    <div style={{color: 'red', marginTop: '20em', textAlign: 'center', position: 'fixed', marginLeft: '8em'}}>Made By <a style={{color: 'red', textDecoration: 'none', marginTop: '10em'}} href="https://github.com/nxora">Nexora</a></div>
+    <div style={{color: 'red', marginTop: '20em', textAlign: 'center', position: 'fixed', marginLeft: '8em'}}>Made By <a style={{color: 'red', textDecoration: 'none', marginTop: '10em'}} href="https://github.com/davex-ai">Nexora</a></div>
     </div>
   );
 }
