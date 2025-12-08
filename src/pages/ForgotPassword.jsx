@@ -46,7 +46,7 @@ export default function ForgotPassword() {
       <div className="links">
         <Link to="/login">Back to Login</Link>
       </div>
-    <div style={{color: 'red', marginTop: '30em', textAlign: 'center', position: 'fixed', marginLeft: '8em'}}>Made By <a style={{color: 'red', textDecoration: 'none', marginTop: '10em'}} href="https://github.com/nxora">Nexora</a></div>
+    <div style={{color: 'red', marginTop: '30em', textAlign: 'center', position: 'fixed', marginLeft: '8em'}}>Made By <a style={{color: 'red', textDecoration: 'none', marginTop: '10em'}} href="https://github.com/davex-ai">Nexora</a></div>
     </div>
   );
 }
