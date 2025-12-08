@@ -25,7 +25,7 @@ A production-ready React authentication template with Firebase Authentication an
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/nxora/Fire-Auth-Kit.git
+git clone https://github.com/dave-ai/Fire-Auth-Kit.git
 cd fire-auth-kit 
 ```
 
